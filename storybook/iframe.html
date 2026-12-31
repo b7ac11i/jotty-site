@@ -512,6 +512,7 @@
   /* All sizes come from the major-third scale in tokens (×1.25, base 16px): caption 0.8rem · body 1rem · lead 1.25rem · heading 1.953rem */
   .sbdocs, .sbdocs-wrapper { font-size: var(--text-body); }
   /* ---------- minimal docs page (shadcn docs layout) ---------- */
+  html[data-theme='dark'] body { background: var(--color-background) !important; color: var(--color-foreground); }
   .sbdocs.sbdocs-wrapper { background: #faf9f5; padding: 56px 48px 120px; }
   .sbdocs.sbdocs-content { max-width: 760px; }
   .sbdocs-title { font-size: var(--text-heading) !important; /* 1.953rem */ font-weight: 700 !important; letter-spacing: -0.02em; line-height: 1.2 !important; margin: 0 0 8px !important; }
@@ -568,8 +569,46 @@
   .sbdocs :not(pre) > code { background: #f0efe9 !important; border: 0 !important; border-radius: 6px !important; padding: 2px 6px !important; font-size: var(--text-caption) !important; color: #25251f !important; white-space: normal !important; word-break: break-word; }
   .sbdocs table:not(.docblock-argstable) { table-layout: auto; max-width: 100%; }
 </style>
+<style>
+  /* ---------- playful layer: the app's warm paper, sun and dotted map ---------- */
+  .sbdocs-title { font-size: var(--text-display) !important; letter-spacing: -0.03em !important; display: flex !important; align-items: center; gap: 12px; }
+  .sbdocs-title::after { content: ''; width: 40px; height: 40px; flex: none; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath fill='%23ffbf30' d='M24 0l5 8 9-4v10l10 2-6 8 6 8-10 2v10l-9-4-5 8-5-8-9 4V34L0 32l6-8-6-8 10-2V4l9 4Z'/%3E%3Cpath d='M17 19v4m14-4v4m-12 5q5 6 10 0' fill='none' stroke='%2324241f' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E") center/contain no-repeat; animation: jt-bob 3.2s ease-in-out infinite; }
+  @keyframes jt-bob { 50% { transform: translateY(-4px) rotate(8deg); } }
+  /* section titles get the orange count dot */
+  .sbdocs-content h2:not(.sb-story *) { display: flex !important; align-items: center; gap: 10px; }
+  .sbdocs-content h2:not(.sb-story *)::before { content: ''; width: 10px; height: 10px; border-radius: 50%; background: #ff6434; flex: none; }
+  /* preview = a white card on the dotted “map” paper, like the IA map in the app */
+  .sbdocs-preview { border-radius: 24px !important; border-color: #e6e3db !important; background: radial-gradient(#d6d3c9 1px, transparent 1.2px) 0 0/14px 14px, #f5f4ef !important; transition: box-shadow .17s, transform .17s; }
+  .sbdocs-preview:hover { box-shadow: 0 5px 18px #37291a12 !important; transform: translateY(-1px); }
+  .sbdocs .sbdocs-preview .docs-story, .sbdocs .sbdocs-preview .docs-story > div, .sbdocs .sbdocs-preview .sb-story { background: transparent !important; }
+  .sbdocs .sbdocs-preview { background: radial-gradient(#d6d3c9 1px, transparent 1.2px) 0 0/14px 14px, #f5f4ef !important; }
+  .sbdocs-preview .docblock-code-toggle { border-radius: 999px !important; margin: 0 10px 10px 0; background: #fff !important; font-weight: 600; }
+  .docblock-source, .sbdocs pre { border-radius: 18px !important; }
+  /* table of contents: the current item is an orange tab */
+  .toc-wrapper .is-active-link { color: #ff6434 !important; font-weight: 700; }
+  .toc-wrapper .is-active-li::before, .toc-wrapper .is-active-link::before { background: #ff6434 !important; }
+  /* inline code = soft orange chip, like the work-type badge */
+  .sbdocs :not(pre) > code { background: #ffebdc !important; color: #8a3916 !important; border-radius: 8px !important; }
+  /* colour swatches and typesets: rounded like cards */
+  .docblock-colorpalette-item > div:last-child > div, .docblock-colorpalette-item [title] { border-radius: 12px; }
+  @media (prefers-reduced-motion: reduce) { .sbdocs-title::after { animation: none; } .sbdocs-preview:hover { transform: none; } }
+</style>
+<style>
+  /* Introduction hero */
+  .jt-hero { position: relative; display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; background: #ffebdc; border: 1px solid #ffdbbf; border-radius: 24px; padding: 28px 24px 24px; margin: 24px 0 16px; overflow: hidden; }
+  .jt-hero p { color: #8a3916 !important; margin: 10px 0 14px !important; }
+  .jt-hero .ot-mascot { width: 170px; margin: -28px -6px -24px 0; }
+  .jt-hero .ot-logo { font-size: var(--text-heading); text-decoration: none !important; }
+  .jt-hero .ot-badge { font-size: var(--text-caption) !important; line-height: 1.5 !important; }
+  .jt-layers { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; margin-bottom: 16px; }
+  .jt-layer { display: grid; background: #fff; border: 1px solid #e8e6df; border-radius: 24px; overflow: hidden; text-decoration: none !important; color: #25251f !important; transition: box-shadow .17s, transform .17s; }
+  .jt-layer:hover { box-shadow: 0 5px 18px #37291a12; transform: translateY(-2px); }
+  .jt-layer b { padding: 14px 18px 0; font-size: var(--text-lead); }
+  .jt-layer span { padding: 2px 18px 16px; color: #716f67; font-size: var(--text-caption); }
+  .jt-layer .ot-scene { height: 72px; }
+</style>
 
-    <script type="module" crossorigin src="./assets/iframe-CPd8QgHj.js"></script>
+    <script type="module" crossorigin src="./assets/iframe-yNjzzmut.js"></script>
   </head>
 
   <body>

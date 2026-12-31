@@ -81,6 +81,24 @@
   .sidebar-item[data-selected='true'] { background: #efeee7 !important; color: #25251f !important; font-weight: 600; }
   .sidebar-item[data-selected='true'] svg { color: #25251f !important; }
   .sidebar-item svg { color: #716f67 !important; }
+  /* no type icons (document / component / story / group) in the sidebar; the expand arrow stays */
+  .sidebar-item svg[type] { display: none !important; }
+</style>
+<style>
+  /* ---------- playful sidebar, like the app's pill nav ---------- */
+  .sidebar-container { background: #fffefa !important; }
+  .sidebar-header > div:first-child { font-size: 0.8rem; }
+  .search-field input, #storybook-explorer-searchfield { border-radius: 999px !important; background: #faf9f5 !important; }
+  .sidebar-item { border-radius: 999px !important; transition: background .17s, transform .17s; }
+  .sidebar-item:hover { background: #00000009 !important; transform: translateX(2px); }
+  .sidebar-item[data-selected='true'] { background: #25251f !important; color: #fff !important; }
+  .sidebar-item[data-selected='true'] a, .sidebar-item[data-selected='true'] button { color: #fff !important; }
+  .sidebar-item[data-selected='true'] svg path { fill: #fff !important; }
+  .sidebar-subheading { color: #25251f !important; font-weight: 700 !important; }
+  .sidebar-subheading > button:first-child::after { content: ''; width: 9px; height: 9px; border-radius: 50%; margin-left: 8px; background: #ff6434; display: inline-block; }
+  #foundations > button:first-child::after { background: #6289ea; }
+  #ui > button:first-child::after { background: #9a74dc; }
+  #jotty > button:first-child::after { background: #40a77f; }
 </style>
  
 

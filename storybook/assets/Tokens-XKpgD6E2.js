@@ -1,4 +1,4 @@
-import{j as n}from"./jsx-runtime-Cf8x2fCZ.js";import{useMDXComponents as t}from"./react-h3OAy68V.js";import{M as r,S as l}from"./index-DITCfT6V.js";import"./index-yBjzXJbu.js";import"./index-G8LIXM5I.js";import"./_commonjsHelpers-CqkleIqs.js";import"./iframe-CPd8QgHj.js";import"./index-BaBTCQBq.js";import"./index-B6ujFmsw.js";import"./index-DgH-xKnr.js";import"./index-Bhqu_tAV.js";const c=`{
+import{j as n}from"./jsx-runtime-Cf8x2fCZ.js";import{useMDXComponents as r}from"./react-h3OAy68V.js";import{M as t,S as l}from"./index-DitfWZGR.js";import"./index-yBjzXJbu.js";import"./index-G8LIXM5I.js";import"./_commonjsHelpers-CqkleIqs.js";import"./iframe-yNjzzmut.js";import"./index-BaBTCQBq.js";import"./index-B6ujFmsw.js";import"./index-DgH-xKnr.js";import"./index-Bhqu_tAV.js";const c=`{
   "$description": "Jotty Design System tokens. Format: W3C Design Tokens (DTCG). Look: warm paper (cream #faf9f5), ink #25251f, one orange accent #ff6434, friendly illustrations (mascot, sun, landscape cards). Semantic layer follows shadcn/ui naming (background/foreground pairs, primary, secondary, muted, accent, destructive, border, input, ring, radius) plus Jotty extensions (brand, surface, status, project, illustration). Tier 1 = primitive, tier 2 = semantic (references primitives), tier 3 = component.",
   "primitive": {
     "color": {
@@ -163,10 +163,79 @@ import{j as n}from"./jsx-runtime-Cf8x2fCZ.js";import{useMDXComponents as t}from"
         }
       },
       "violet": {
+        "300": {
+          "$type": "color",
+          "$value": "#a397f2",
+          "$description": "Focus ring on dark"
+        },
         "500": {
           "$type": "color",
           "$value": "#7565db",
           "$description": "Focus ring"
+        }
+      },
+      "night": {
+        "50": {
+          "$type": "color",
+          "$value": "#f6f4ee",
+          "$description": "Dark: text"
+        },
+        "300": {
+          "$type": "color",
+          "$value": "#bcbcc3",
+          "$description": "Dark: muted text"
+        },
+        "400": {
+          "$type": "color",
+          "$value": "#86868e",
+          "$description": "Dark: checkbox ring"
+        },
+        "450": {
+          "$type": "color",
+          "$value": "#44454e",
+          "$description": "Dark: progress track"
+        },
+        "500": {
+          "$type": "color",
+          "$value": "#53545c",
+          "$description": "Dark: input border"
+        },
+        "600": {
+          "$type": "color",
+          "$value": "#3b3c43",
+          "$description": "Dark: hairline"
+        },
+        "700": {
+          "$type": "color",
+          "$value": "#303137",
+          "$description": "Dark: selected / sunken"
+        },
+        "800": {
+          "$type": "color",
+          "$value": "#232429",
+          "$description": "Dark: cards"
+        },
+        "850": {
+          "$type": "color",
+          "$value": "#1c1d21",
+          "$description": "Dark: header"
+        },
+        "950": {
+          "$type": "color",
+          "$value": "#16171b",
+          "$description": "Dark: page"
+        }
+      },
+      "cream": {
+        "100": {
+          "$type": "color",
+          "$value": "#fff3e9",
+          "$description": "Dark: primary pill"
+        },
+        "300": {
+          "$type": "color",
+          "$value": "#ffd1b7",
+          "$description": "Dark: primary hover"
         }
       },
       "white": {
@@ -661,6 +730,11 @@ import{j as n}from"./jsx-runtime-Cf8x2fCZ.js";import{useMDXComponents as t}from"
         "$value": "#282720",
         "$description": "Outline stroke"
       },
+      "pole": {
+        "$type": "color",
+        "$value": "#303348",
+        "$description": "Flag pole and birds in landscapes"
+      },
       "sun": {
         "$type": "color",
         "$value": "{primitive.color.amber.400}"
@@ -826,16 +900,256 @@ import{j as n}from"./jsx-runtime-Cf8x2fCZ.js";import{useMDXComponents as t}from"
         "$value": "34px"
       }
     }
+  },
+  "dark": {
+    "$description": "Dark theme. Each token overrides the semantic token with the same path; the build writes them under :root[data-theme=\\"dark\\"]. Components need no change.",
+    "color": {
+      "background": {
+        "$type": "color",
+        "$value": "{primitive.color.night.950}"
+      },
+      "foreground": {
+        "$type": "color",
+        "$value": "{primitive.color.night.50}"
+      },
+      "card": {
+        "$type": "color",
+        "$value": "{primitive.color.night.800}"
+      },
+      "card-foreground": {
+        "$type": "color",
+        "$value": "{primitive.color.night.50}"
+      },
+      "popover": {
+        "$type": "color",
+        "$value": "{primitive.color.night.800}"
+      },
+      "popover-foreground": {
+        "$type": "color",
+        "$value": "{primitive.color.night.50}"
+      },
+      "primary": {
+        "$type": "color",
+        "$value": "{primitive.color.cream.100}",
+        "$description": "Cream pill on dark"
+      },
+      "primary-foreground": {
+        "$type": "color",
+        "$value": "{primitive.color.night.850}"
+      },
+      "primary-hover": {
+        "$type": "color",
+        "$value": "{primitive.color.cream.300}"
+      },
+      "secondary": {
+        "$type": "color",
+        "$value": "{primitive.color.night.700}"
+      },
+      "secondary-foreground": {
+        "$type": "color",
+        "$value": "{primitive.color.night.50}"
+      },
+      "muted": {
+        "$type": "color",
+        "$value": "{primitive.color.night.450}"
+      },
+      "muted-foreground": {
+        "$type": "color",
+        "$value": "{primitive.color.night.300}"
+      },
+      "accent": {
+        "$type": "color",
+        "$value": "{primitive.color.night.700}"
+      },
+      "accent-foreground": {
+        "$type": "color",
+        "$value": "{primitive.color.night.50}"
+      },
+      "destructive": {
+        "$type": "color",
+        "$value": "#ff998c"
+      },
+      "destructive-foreground": {
+        "$type": "color",
+        "$value": "{primitive.color.night.950}"
+      },
+      "border": {
+        "$type": "color",
+        "$value": "{primitive.color.night.600}"
+      },
+      "input": {
+        "$type": "color",
+        "$value": "{primitive.color.night.500}"
+      },
+      "ring": {
+        "$type": "color",
+        "$value": "{primitive.color.violet.300}"
+      },
+      "brand": {
+        "$type": "color",
+        "$value": "#ff9369"
+      },
+      "brand-foreground": {
+        "$type": "color",
+        "$value": "#291d18"
+      },
+      "brand-soft": {
+        "$type": "color",
+        "$value": "#402b24"
+      },
+      "brand-soft-border": {
+        "$type": "color",
+        "$value": "#634131"
+      },
+      "brand-soft-foreground": {
+        "$type": "color",
+        "$value": "#ffc29c"
+      },
+      "surface": {
+        "$type": "color",
+        "$value": "{primitive.color.night.850}"
+      },
+      "surface-sunken": {
+        "$type": "color",
+        "$value": "{primitive.color.night.700}"
+      },
+      "surface-raised": {
+        "$type": "color",
+        "$value": "#282324"
+      },
+      "success": {
+        "$type": "color",
+        "$value": "#67ba8b"
+      },
+      "success-soft": {
+        "$type": "color",
+        "$value": "#224938"
+      },
+      "control-border": {
+        "$type": "color",
+        "$value": "{primitive.color.night.400}"
+      },
+      "connector": {
+        "$type": "color",
+        "$value": "#696a74"
+      }
+    },
+    "status": {
+      "late": {
+        "bg": {
+          "$type": "color",
+          "$value": "#582e29"
+        },
+        "fg": {
+          "$type": "color",
+          "$value": "#ffb7a1"
+        }
+      },
+      "soon": {
+        "bg": {
+          "$type": "color",
+          "$value": "#503c1e"
+        },
+        "fg": {
+          "$type": "color",
+          "$value": "#ffda86"
+        }
+      },
+      "done": {
+        "bg": {
+          "$type": "color",
+          "$value": "#224938"
+        },
+        "fg": {
+          "$type": "color",
+          "$value": "#a3e9be"
+        }
+      },
+      "info": {
+        "bg": {
+          "$type": "color",
+          "$value": "#593829"
+        },
+        "fg": {
+          "$type": "color",
+          "$value": "#ffc29c"
+        }
+      }
+    },
+    "project": {
+      "blue": {
+        "sky": {
+          "$type": "color",
+          "$value": "#242b50",
+          "$description": "Night sky"
+        },
+        "tree": {
+          "$type": "color",
+          "$value": "#15172b"
+        },
+        "soft": {
+          "$type": "color",
+          "$value": "#454a58"
+        }
+      },
+      "violet": {
+        "sky": {
+          "$type": "color",
+          "$value": "#242b50"
+        },
+        "tree": {
+          "$type": "color",
+          "$value": "#15172b"
+        },
+        "soft": {
+          "$type": "color",
+          "$value": "#484758"
+        }
+      },
+      "green": {
+        "sky": {
+          "$type": "color",
+          "$value": "#242b50"
+        },
+        "tree": {
+          "$type": "color",
+          "$value": "#15172b"
+        },
+        "soft": {
+          "$type": "color",
+          "$value": "#434c51"
+        }
+      }
+    },
+    "illustration": {
+      "sun": {
+        "$type": "color",
+        "$value": "#fff0b0",
+        "$description": "Moonlit sun"
+      },
+      "cloud": {
+        "$type": "color",
+        "$value": "#545f88"
+      },
+      "path": {
+        "$type": "color",
+        "$value": "#b7badb"
+      },
+      "pole": {
+        "$type": "color",
+        "$value": "#c1c4de"
+      }
+    }
   }
 }
-`;function o(i){const e={code:"code",h1:"h1",h2:"h2",p:"p",pre:"pre",strong:"strong",table:"table",tbody:"tbody",td:"td",th:"th",thead:"thead",tr:"tr",...t(),...i.components};return n.jsxs(n.Fragment,{children:[n.jsx(r,{title:"Foundations/Tokens"}),`
+`;function i(o){const e={code:"code",h1:"h1",h2:"h2",p:"p",pre:"pre",strong:"strong",table:"table",tbody:"tbody",td:"td",th:"th",thead:"thead",tr:"tr",...r(),...o.components};return n.jsxs(n.Fragment,{children:[n.jsx(t,{title:"Foundations/Tokens"}),`
 `,n.jsx(e.h1,{id:"design-tokens",children:"Design tokens"}),`
 `,n.jsxs(e.p,{children:[n.jsxs(e.strong,{children:["Source of truth: ",n.jsx(e.code,{children:"tokens/tokens.json"})]}),", written in the W3C Design Tokens (DTCG) format: every token has ",n.jsx(e.code,{children:"$type"})," and ",n.jsx(e.code,{children:"$value"}),"; references use ",n.jsx(e.code,{children:"{path.to.token}"}),"."]}),`
 `,n.jsx(e.pre,{children:n.jsx(e.code,{children:`tokens/tokens.json ──npm run tokens──▶ src/styles/tokens.css   (CSS variables, used by every component)
                                       src/tokens/tokens.ts    (typed values for JS: docs, tests)
 `})}),`
-`,n.jsx(e.h2,{id:"three-tiers",children:"Three tiers"}),`
-`,n.jsxs(e.table,{children:[n.jsx(e.thead,{children:n.jsxs(e.tr,{children:[n.jsx(e.th,{children:"Tier"}),n.jsx(e.th,{children:"Example"}),n.jsx(e.th,{children:"CSS variable"}),n.jsx(e.th,{children:"Rule"})]})}),n.jsxs(e.tbody,{children:[n.jsxs(e.tr,{children:[n.jsx(e.td,{children:n.jsx(e.strong,{children:"primitive"})}),n.jsx(e.td,{children:n.jsx(e.code,{children:"primitive.color.ink.900"})}),n.jsx(e.td,{children:n.jsx(e.code,{children:"--color-ink-900"})}),n.jsx(e.td,{children:"Raw values. Not used in components."})]}),n.jsxs(e.tr,{children:[n.jsx(e.td,{children:n.jsx(e.strong,{children:"semantic"})}),n.jsxs(e.td,{children:[n.jsx(e.code,{children:"semantic.color.primary"})," → ",n.jsx(e.code,{children:"{primitive.color.ink.900}"})]}),n.jsx(e.td,{children:n.jsx(e.code,{children:"--color-primary"})}),n.jsx(e.td,{children:"Meaning (shadcn/ui names). Components use these."})]}),n.jsxs(e.tr,{children:[n.jsx(e.td,{children:n.jsx(e.strong,{children:"component"})}),n.jsx(e.td,{children:n.jsx(e.code,{children:"component.button.height"})}),n.jsx(e.td,{children:n.jsx(e.code,{children:"--button-height"})}),n.jsx(e.td,{children:"One component's decisions."})]})]})]}),`
-`,n.jsxs(e.p,{children:["Variable name = path without the tier, joined with ",n.jsx(e.code,{children:"-"}),". Changing a primitive updates every semantic token that points to it."]}),`
+`,n.jsx(e.h2,{id:"tiers",children:"Tiers"}),`
+`,n.jsxs(e.table,{children:[n.jsx(e.thead,{children:n.jsxs(e.tr,{children:[n.jsx(e.th,{children:"Tier"}),n.jsx(e.th,{children:"Example"}),n.jsx(e.th,{children:"CSS variable"}),n.jsx(e.th,{children:"Rule"})]})}),n.jsxs(e.tbody,{children:[n.jsxs(e.tr,{children:[n.jsx(e.td,{children:n.jsx(e.strong,{children:"primitive"})}),n.jsx(e.td,{children:n.jsx(e.code,{children:"primitive.color.ink.900"})}),n.jsx(e.td,{children:n.jsx(e.code,{children:"--color-ink-900"})}),n.jsx(e.td,{children:"Raw values. Not used in components."})]}),n.jsxs(e.tr,{children:[n.jsx(e.td,{children:n.jsx(e.strong,{children:"semantic"})}),n.jsxs(e.td,{children:[n.jsx(e.code,{children:"semantic.color.primary"})," → ",n.jsx(e.code,{children:"{primitive.color.ink.900}"})]}),n.jsx(e.td,{children:n.jsx(e.code,{children:"--color-primary"})}),n.jsx(e.td,{children:"Meaning (shadcn/ui names). Components use these."})]}),n.jsxs(e.tr,{children:[n.jsx(e.td,{children:n.jsx(e.strong,{children:"component"})}),n.jsx(e.td,{children:n.jsx(e.code,{children:"component.button.height"})}),n.jsx(e.td,{children:n.jsx(e.code,{children:"--button-height"})}),n.jsx(e.td,{children:"One component's decisions."})]}),n.jsxs(e.tr,{children:[n.jsx(e.td,{children:n.jsx(e.strong,{children:"dark"})}),n.jsxs(e.td,{children:[n.jsx(e.code,{children:"dark.color.background"})," → ",n.jsx(e.code,{children:"{primitive.color.night.950}"})]}),n.jsxs(e.td,{children:[n.jsx(e.code,{children:"--color-background"})," under ",n.jsx(e.code,{children:":root[data-theme='dark']"})]}),n.jsx(e.td,{children:"Overrides the semantic token with the same path. Components need no change."})]})]})]}),`
+`,n.jsxs(e.p,{children:["Variable name = path without the tier, joined with ",n.jsx(e.code,{children:"-"}),". A ",n.jsx(e.code,{children:"dark.*"})," token must match an existing ",n.jsx(e.code,{children:"semantic.*"})," path, or the build fails. Changing a primitive updates every semantic token that points to it."]}),`
 `,n.jsx(e.h2,{id:"full-file",children:"Full file"}),`
-`,n.jsx(l,{language:"json",code:c})]})}function g(i={}){const{wrapper:e}={...t(),...i.components};return e?n.jsx(e,{...i,children:n.jsx(o,{...i})}):o(i)}export{g as default};
+`,n.jsx(l,{language:"json",code:c})]})}function g(o={}){const{wrapper:e}={...r(),...o.components};return e?n.jsx(e,{...o,children:n.jsx(i,{...o})}):i(o)}export{g as default};
