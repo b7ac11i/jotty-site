@@ -1,5 +1,5 @@
-import{j as n}from"./jsx-runtime-Cf8x2fCZ.js";import{useMDXComponents as i}from"./react-h3OAy68V.js";import{M as r,S as l}from"./index-Dk_5k3pg.js";import"./index-yBjzXJbu.js";import"./index-G8LIXM5I.js";import"./_commonjsHelpers-CqkleIqs.js";import"./iframe-Bh3WPuyS.js";import"./index-BaBTCQBq.js";import"./index-B6ujFmsw.js";import"./index-DgH-xKnr.js";import"./index-Bhqu_tAV.js";const a=`{
-  "$description": "Orbit Design System tokens for Orbitrack. Format: W3C Design Tokens (DTCG). Semantic layer follows shadcn/ui naming (background/foreground pairs, primary, secondary, muted, accent, destructive, border, input, ring, radius) plus Orbit extensions (brand, success, warning, stage, project, planet). Tier 1 = primitive, tier 2 = semantic (references primitives), tier 3 = component.",
+import{j as n}from"./jsx-runtime-Cf8x2fCZ.js";import{useMDXComponents as i}from"./react-h3OAy68V.js";import{M as r,S as l}from"./index-3hcIYJ8J.js";import"./index-yBjzXJbu.js";import"./index-G8LIXM5I.js";import"./_commonjsHelpers-CqkleIqs.js";import"./iframe-GktmK0HV.js";import"./index-BaBTCQBq.js";import"./index-B6ujFmsw.js";import"./index-DgH-xKnr.js";import"./index-Bhqu_tAV.js";const a=`{
+  "$description": "Jotty Design System tokens for Jotty. Format: W3C Design Tokens (DTCG). Semantic layer follows shadcn/ui naming (background/foreground pairs, primary, secondary, muted, accent, destructive, border, input, ring, radius) plus Jotty extensions (brand, success, warning, stage, project, planet). Tier 1 = primitive, tier 2 = semantic (references primitives), tier 3 = component.",
   "primitive": {
     "color": {
       "neutral": {
@@ -341,17 +341,17 @@ import{j as n}from"./jsx-runtime-Cf8x2fCZ.js";import{useMDXComponents as i}from"
       "brand": {
         "$type": "color",
         "$value": "{primitive.color.sun.500}",
-        "$description": "Orbit extension: the sun = today, overdue, urgency"
+        "$description": "Jotty extension: the sun = today, overdue, urgency"
       },
       "brand-soft": {
         "$type": "color",
         "$value": "{primitive.color.sun.900}",
-        "$description": "Orbit extension: background of an urgent stat"
+        "$description": "Jotty extension: background of an urgent stat"
       },
       "success": {
         "$type": "color",
         "$value": "{primitive.color.green.500}",
-        "$description": "Orbit extension: progress, done, healthy leaves"
+        "$description": "Jotty extension: progress, done, healthy leaves"
       },
       "success-soft": {
         "$type": "color",
@@ -360,7 +360,7 @@ import{j as n}from"./jsx-runtime-Cf8x2fCZ.js";import{useMDXComponents as i}from"
       "warning": {
         "$type": "color",
         "$value": "{primitive.color.gold.500}",
-        "$description": "Orbit extension: blocked, wilting"
+        "$description": "Jotty extension: blocked, wilting"
       },
       "warning-soft": {
         "$type": "color",
@@ -369,7 +369,7 @@ import{j as n}from"./jsx-runtime-Cf8x2fCZ.js";import{useMDXComponents as i}from"
       "stage": {
         "$type": "color",
         "$value": "{primitive.color.neutral.0}",
-        "$description": "Orbit extension: orbit / garden canvas"
+        "$description": "Jotty extension: orbit / garden canvas"
       }
     },
     "project": {
@@ -542,7 +542,7 @@ import{j as n}from"./jsx-runtime-Cf8x2fCZ.js";import{useMDXComponents as i}from"
       }
     },
     "radius": {
-      "$description": "shadcn style: one base radius, the rest derived. Orbit uses a large base for its friendly, rounded mood.",
+      "$description": "shadcn style: one base radius, the rest derived. Jotty uses a large base for its friendly, rounded mood.",
       "base": {
         "$type": "dimension",
         "$value": "{primitive.radius.md}"

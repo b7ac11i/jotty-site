@@ -511,20 +511,22 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet" />
 <style>
+  /* All sizes come from the major-third scale in tokens (×1.25, base 16px): caption 0.8rem · body 1rem · lead 1.25rem · heading 1.953rem */
+  .sbdocs, .sbdocs-wrapper { font-size: var(--text-body); }
   /* ---------- minimal docs page (shadcn docs layout) ---------- */
   .sbdocs.sbdocs-wrapper { background: #0b0b0b; padding: 56px 48px 120px; }
   .sbdocs.sbdocs-content { max-width: 760px; }
-  .sbdocs-title { font-size: 30px !important; font-weight: 700 !important; letter-spacing: -0.02em; line-height: 1.2 !important; margin: 0 0 8px !important; }
+  .sbdocs-title { font-size: var(--text-heading) !important; /* 1.953rem */ font-weight: 700 !important; letter-spacing: -0.02em; line-height: 1.2 !important; margin: 0 0 8px !important; }
   .sbdocs-subtitle, .sbdocs-title + .sbdocs-p, .sbdocs-title + p { color: #a3a3a0 !important; }
-  .sbdocs-p, .sbdocs-li { color: #c9c9c5; font-size: 15px !important; line-height: 1.75 !important; }
-  .sbdocs-h2 { font-size: 20px !important; font-weight: 600 !important; letter-spacing: -0.01em; border: 0 !important; padding: 0 !important; margin: 64px 0 16px !important; }
-  .sbdocs-h3 { font-size: 16px !important; font-weight: 600 !important; margin: 40px 0 12px !important; }
+  .sbdocs-p, .sbdocs-li { color: #c9c9c5; font-size: var(--text-body) !important; line-height: 1.75 !important; }
+  .sbdocs-h2 { font-size: var(--text-lead) !important; font-weight: 600 !important; letter-spacing: -0.01em; border: 0 !important; padding: 0 !important; margin: 64px 0 16px !important; }
+  .sbdocs-h3 { font-size: var(--text-body) !important; font-weight: 600 !important; margin: 40px 0 12px !important; }
   .sbdocs-h2 + .sbdocs-p, .sbdocs-h3 + .sbdocs-p { color: #a3a3a0; margin-top: -4px !important; }
   /* every h2 (incl. the "Examples" heading Storybook makes uppercase) looks like a shadcn section title */
-  .sbdocs-content h2:not(.sb-story *) { text-transform: none !important; letter-spacing: -0.01em !important; font-size: 20px !important; font-weight: 600 !important; color: #f5f5f3 !important; border: 0 !important; margin: 72px 0 8px !important; padding: 0 !important; }
-  .sbdocs-content h3:not(.sb-story *) { font-size: 16px !important; font-weight: 600 !important; margin: 56px 0 0 !important; }
+  .sbdocs-content h2:not(.sb-story *) { text-transform: none !important; letter-spacing: -0.01em !important; font-size: var(--text-lead) !important; font-weight: 600 !important; color: #f5f5f3 !important; border: 0 !important; margin: 72px 0 8px !important; padding: 0 !important; }
+  .sbdocs-content h3:not(.sb-story *) { font-size: var(--text-body) !important; font-weight: 600 !important; margin: 56px 0 0 !important; }
   .sbdocs-content h3:not(.sb-story *) + .sbdocs-p { color: #a3a3a0 !important; margin: 4px 0 0 !important; }
-  .toc-wrapper > *:first-child { text-transform: none !important; letter-spacing: 0 !important; font-weight: 600 !important; color: #f5f5f3 !important; font-size: 13px !important; }
+  .toc-wrapper > *:first-child { text-transform: none !important; letter-spacing: 0 !important; font-weight: 600 !important; color: #f5f5f3 !important; font-size: var(--text-caption) !important; }
   .sbdocs a { color: #f5f5f3; text-decoration: underline; text-underline-offset: 4px; text-decoration-color: #525252; }
 
   /* preview box: hairline border, lots of air, component centred */
@@ -533,13 +535,13 @@
   /* air + centring live inside the story element, because Storybook measures that element's height */
   .sbdocs-preview .docs-story > div:first-child { padding: 0 !important; }
   .sbdocs-preview .sb-story > div { display: flex; justify-content: center; align-items: center; min-height: 200px; padding: 48px 32px; box-sizing: border-box; }
-  .sbdocs-preview .docblock-code-toggle { background: transparent !important; color: #a3a3a0 !important; border: 1px solid #262626 !important; border-radius: 8px 0 0 0 !important; font-size: 12px !important; }
+  .sbdocs-preview .docblock-code-toggle { background: transparent !important; color: #a3a3a0 !important; border: 1px solid #262626 !important; border-radius: 8px 0 0 0 !important; font-size: var(--text-caption) !important; }
   .sbdocs-preview .docblock-code-toggle:hover { color: #f5f5f3 !important; }
   .docblock-source, .sbdocs pre { background: #111 !important; border: 1px solid #262626 !important; border-radius: 12px !important; box-shadow: none !important; }
 
   /* API reference table: plain rows, no zebra, no card */
   .docblock-argstable { border-collapse: collapse !important; box-shadow: none !important; }
-  .docblock-argstable-head th { color: #a3a3a0 !important; font-weight: 500 !important; font-size: 13px !important; border-bottom: 1px solid #262626 !important; background: transparent !important; }
+  .docblock-argstable-head th { color: #a3a3a0 !important; font-weight: 500 !important; font-size: var(--text-caption) !important; border-bottom: 1px solid #262626 !important; background: transparent !important; }
   .docblock-argstable-body { box-shadow: none !important; filter: none !important; }
   .docblock-argstable-body tr { background: transparent !important; }
   .docblock-argstable-body td { border-top: 0 !important; border-bottom: 1px solid #1f1f1f !important; background: transparent !important; padding-top: 14px !important; padding-bottom: 14px !important; }
@@ -549,7 +551,7 @@
   .docblock-colorpalette { gap: 12px; }
 
   /* right-hand "On this page" */
-  .sbdocs-toc--custom, .toc-wrapper { font-size: 13px; }
+  .sbdocs-toc--custom, .toc-wrapper { font-size: var(--text-caption); }
   .toc-wrapper .toc-list-item a, .toc-wrapper a { color: #a3a3a0 !important; text-decoration: none !important; }
   .toc-wrapper .is-active-link { color: #f5f5f3 !important; font-weight: 500; }
   .toc-wrapper .toc-list-item::before, .toc-wrapper .toc-link::before { background: #262626 !important; }
@@ -558,18 +560,18 @@
 </style>
 <style>
   /* markdown tables in MDX docs: hairline rows like shadcn */
-  .sbdocs-table, .sbdocs table:not(.docblock-argstable) { width: 100%; border-collapse: collapse !important; font-size: 14px; margin: 16px 0 !important; display: table !important; }
+  .sbdocs-table, .sbdocs table:not(.docblock-argstable) { width: 100%; border-collapse: collapse !important; font-size: var(--text-body); margin: 16px 0 !important; display: table !important; }
   .sbdocs-table th, .sbdocs-table td, .sbdocs table:not(.docblock-argstable) th, .sbdocs table:not(.docblock-argstable) td { border: 0 !important; border-bottom: 1px solid #1f1f1f !important; background: transparent !important; padding: 12px 12px 12px 0 !important; text-align: left; vertical-align: top; }
   .sbdocs-table th, .sbdocs table:not(.docblock-argstable) th { color: #a3a3a0; font-weight: 500; border-bottom-color: #262626 !important; }
   .sbdocs-table tr, .sbdocs table:not(.docblock-argstable) tr { background: transparent !important; border: 0 !important; }
 </style>
 <style>
   /* inline code: soft chip, no border, wraps (shadcn style) */
-  .sbdocs :not(pre) > code { background: #1a1a1a !important; border: 0 !important; border-radius: 6px !important; padding: 2px 6px !important; font-size: 13px !important; color: #e5e5e2 !important; white-space: normal !important; word-break: break-word; }
+  .sbdocs :not(pre) > code { background: #1a1a1a !important; border: 0 !important; border-radius: 6px !important; padding: 2px 6px !important; font-size: var(--text-caption) !important; color: #e5e5e2 !important; white-space: normal !important; word-break: break-word; }
   .sbdocs table:not(.docblock-argstable) { table-layout: auto; max-width: 100%; }
 </style>
 
-    <script type="module" crossorigin src="./assets/iframe-Bh3WPuyS.js"></script>
+    <script type="module" crossorigin src="./assets/iframe-GktmK0HV.js"></script>
   </head>
 
   <body>
