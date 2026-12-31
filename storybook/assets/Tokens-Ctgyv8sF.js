@@ -1,4 +1,4 @@
-import{j as n}from"./jsx-runtime-Cf8x2fCZ.js";import{useMDXComponents as i}from"./react-h3OAy68V.js";import{M as r,S as l}from"./index-BBLgkaxt.js";import"./index-yBjzXJbu.js";import"./index-G8LIXM5I.js";import"./_commonjsHelpers-CqkleIqs.js";import"./iframe-D4HNntU8.js";import"./index-CWEPZhgD.js";import"./index-BaBTCQBq.js";import"./index-B6ujFmsw.js";import"./index-DgH-xKnr.js";import"./index-Bhqu_tAV.js";const a=`{
+import{j as n}from"./jsx-runtime-Cf8x2fCZ.js";import{useMDXComponents as i}from"./react-h3OAy68V.js";import{M as r,S as l}from"./index-Dk_5k3pg.js";import"./index-yBjzXJbu.js";import"./index-G8LIXM5I.js";import"./_commonjsHelpers-CqkleIqs.js";import"./iframe-Bh3WPuyS.js";import"./index-BaBTCQBq.js";import"./index-B6ujFmsw.js";import"./index-DgH-xKnr.js";import"./index-Bhqu_tAV.js";const a=`{
   "$description": "Orbit Design System tokens for Orbitrack. Format: W3C Design Tokens (DTCG). Semantic layer follows shadcn/ui naming (background/foreground pairs, primary, secondary, muted, accent, destructive, border, input, ring, radius) plus Orbit extensions (brand, success, warning, stage, project, planet). Tier 1 = primitive, tier 2 = semantic (references primitives), tier 3 = component.",
   "primitive": {
     "color": {
@@ -609,18 +609,14 @@ import{j as n}from"./jsx-runtime-Cf8x2fCZ.js";import{useMDXComponents as i}from"
       }
     }
   }
-}`;function t(o){const e={code:"code",h1:"h1",h2:"h2",p:"p",pre:"pre",strong:"strong",...i(),...o.components};return n.jsxs(n.Fragment,{children:[n.jsx(r,{title:"Foundations/Tokens"}),`
+}`;function t(o){const e={code:"code",h1:"h1",h2:"h2",p:"p",pre:"pre",strong:"strong",table:"table",tbody:"tbody",td:"td",th:"th",thead:"thead",tr:"tr",...i(),...o.components};return n.jsxs(n.Fragment,{children:[n.jsx(r,{title:"Foundations/Tokens"}),`
 `,n.jsx(e.h1,{id:"design-tokens",children:"Design tokens"}),`
 `,n.jsxs(e.p,{children:[n.jsxs(e.strong,{children:["Source of truth: ",n.jsx(e.code,{children:"tokens/tokens.json"})]}),", written in the W3C Design Tokens (DTCG) format: every token has ",n.jsx(e.code,{children:"$type"})," and ",n.jsx(e.code,{children:"$value"}),"; references use ",n.jsx(e.code,{children:"{path.to.token}"}),"."]}),`
 `,n.jsx(e.pre,{children:n.jsx(e.code,{children:`tokens/tokens.json ──npm run tokens──▶ src/styles/tokens.css   (CSS variables, used by every component)
                                       src/tokens/tokens.ts    (typed values for JS: SVG gradients, docs)
 `})}),`
 `,n.jsx(e.h2,{id:"three-tiers",children:"Three tiers"}),`
-`,n.jsxs(e.p,{children:[`| Tier | Example | CSS variable | Rule |
-| --- | --- | --- | --- |
-| `,n.jsx(e.strong,{children:"primitive"})," | ",n.jsx(e.code,{children:"primitive.color.neutral.900"})," | ",n.jsx(e.code,{children:"--color-neutral-900"}),` | Raw values. Not used in components. |
-| `,n.jsx(e.strong,{children:"semantic"})," | ",n.jsx(e.code,{children:"semantic.color.primary"})," → ",n.jsx(e.code,{children:"{primitive.color.neutral.900}"})," | ",n.jsx(e.code,{children:"--color-primary"}),` | Meaning (shadcn/ui names). Components use these. |
-| `,n.jsx(e.strong,{children:"component"})," | ",n.jsx(e.code,{children:"component.button.height"})," | ",n.jsx(e.code,{children:"--button-height"})," | One component's decisions. |"]}),`
+`,n.jsxs(e.table,{children:[n.jsx(e.thead,{children:n.jsxs(e.tr,{children:[n.jsx(e.th,{children:"Tier"}),n.jsx(e.th,{children:"Example"}),n.jsx(e.th,{children:"CSS variable"}),n.jsx(e.th,{children:"Rule"})]})}),n.jsxs(e.tbody,{children:[n.jsxs(e.tr,{children:[n.jsx(e.td,{children:n.jsx(e.strong,{children:"primitive"})}),n.jsx(e.td,{children:n.jsx(e.code,{children:"primitive.color.neutral.900"})}),n.jsx(e.td,{children:n.jsx(e.code,{children:"--color-neutral-900"})}),n.jsx(e.td,{children:"Raw values. Not used in components."})]}),n.jsxs(e.tr,{children:[n.jsx(e.td,{children:n.jsx(e.strong,{children:"semantic"})}),n.jsxs(e.td,{children:[n.jsx(e.code,{children:"semantic.color.primary"})," → ",n.jsx(e.code,{children:"{primitive.color.neutral.900}"})]}),n.jsx(e.td,{children:n.jsx(e.code,{children:"--color-primary"})}),n.jsx(e.td,{children:"Meaning (shadcn/ui names). Components use these."})]}),n.jsxs(e.tr,{children:[n.jsx(e.td,{children:n.jsx(e.strong,{children:"component"})}),n.jsx(e.td,{children:n.jsx(e.code,{children:"component.button.height"})}),n.jsx(e.td,{children:n.jsx(e.code,{children:"--button-height"})}),n.jsx(e.td,{children:"One component's decisions."})]})]})]}),`
 `,n.jsxs(e.p,{children:["Variable name = path without the tier, joined with ",n.jsx(e.code,{children:"-"}),". Changing a primitive updates every semantic token that points to it."]}),`
 `,n.jsx(e.h2,{id:"full-file",children:"Full file"}),`
-`,n.jsx(l,{language:"json",code:a})]})}function b(o={}){const{wrapper:e}={...i(),...o.components};return e?n.jsx(e,{...o,children:n.jsx(t,{...o})}):t(o)}export{b as default};
+`,n.jsx(l,{language:"json",code:a})]})}function g(o={}){const{wrapper:e}={...i(),...o.components};return e?n.jsx(e,{...o,children:n.jsx(t,{...o})}):t(o)}export{g as default};
