@@ -67,17 +67,20 @@
     <link href="./sb-addons/a11y-9/manager-bundle.js" rel="modulepreload" />
     
     <link href="./sb-addons/storybook-10/manager-bundle.js" rel="modulepreload" />
-      <link rel="preconnect" href="https://fonts.googleapis.com" />
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet" />
+      <style>
+  @font-face { font-family: 'Google Sans Thai'; src: url('./fonts/GoogleSans-Regular.ttf') format('truetype'); font-weight: 400; font-display: swap; }
+  @font-face { font-family: 'Google Sans Thai'; src: url('./fonts/GoogleSans-SemiBold.ttf') format('truetype'); font-weight: 500 600; font-display: swap; }
+  @font-face { font-family: 'Google Sans Thai'; src: url('./fonts/GoogleSans-Bold.ttf') format('truetype'); font-weight: 700; font-display: swap; }
+</style>
 <style>
   /* sidebar: quiet, like shadcn docs */
-  .sidebar-container { background: #0b0b0b !important; border-right: 1px solid #1f1f1f; }
+  .sidebar-container { background: #fffefa !important; border-right: 1px solid #efeee7; }
   .sidebar-header { padding: 4px 8px 12px !important; }
-  .sidebar-subheading { color: #737373 !important; font-weight: 500 !important; letter-spacing: 0 !important; text-transform: none !important; font-size: 0.8rem !important; } /* major third: caption */
+  .sidebar-subheading { color: #716f67 !important; font-weight: 500 !important; letter-spacing: 0 !important; text-transform: none !important; font-size: 0.8rem !important; } /* major third: caption */
   .sidebar-item { font-size: 0.8rem !important; /* major third: caption 12.8px */ border-radius: 8px !important; min-height: 32px; }
-  .sidebar-item[data-selected='true'] { background: #1f1f1f !important; color: #f5f5f3 !important; font-weight: 600; }
-  .sidebar-item[data-selected='true'] svg { color: #f5f5f3 !important; }
-  .sidebar-item svg { color: #737373 !important; }
+  .sidebar-item[data-selected='true'] { background: #efeee7 !important; color: #25251f !important; font-weight: 600; }
+  .sidebar-item[data-selected='true'] svg { color: #25251f !important; }
+  .sidebar-item svg { color: #716f67 !important; }
 </style>
  
 
