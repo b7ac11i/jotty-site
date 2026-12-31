@@ -1,0 +1,1 @@
+import{j as t}from"./jsx-runtime-Cf8x2fCZ.js";import{c as e}from"./utils-Di0XqhyI.js";const d=({className:o,...s})=>t.jsx("kbd",{className:e("ot-kbd",o),...s});d.__docgenInfo={description:"Keyboard key (shadcn/ui Kbd). Shortcuts live in help and tooltips, never in button labels.",methods:[],displayName:"Kbd"};export{d as K};
